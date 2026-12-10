@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f6fbf7;
+  --color-brand: #059669;
+  --color-ink: #1f2937;
+}
+
+body {
+  background-color: #f6fbf7;
+  color: #1f2937;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+.btn-primary {
+  border-radius: 0.5rem;
+  background-color: #059669;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fff;
+}
+.btn-primary:hover { background-color: #047857; }
+.btn-primary:disabled { opacity: 0.5; }
+
+.btn-secondary {
+  border-radius: 0.5rem;
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155;
+}
+.btn-secondary:hover { border-color: #059669; }
+.btn-secondary:disabled { opacity: 0.5; }
+
+.input {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid #cbd5e1;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  background: #fff;
+}
+.input:focus { outline: 2px solid #059669; outline-offset: 0; border-color: #059669; }
+
+/* WhatsApp-style chat bubble for message previews */
+.wa-bubble {
+  background: #dcf8c6;
+  border-radius: 0.75rem;
+  border-top-right-radius: 0.15rem;
+  padding: 0.6rem 0.8rem;
+  max-width: 26rem;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.08);
+}
+.wa-bubble-in {
+  background: #fff;
+  border-radius: 0.75rem;
+  border-top-left-radius: 0.15rem;
+  padding: 0.6rem 0.8rem;
+  max-width: 26rem;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.08);
+}
+
+/* ---------- Print: only the homework export prints ---------- */
+@media print {
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    color: #000;
+  }
+  .no-print { display: none !important; }
+}
